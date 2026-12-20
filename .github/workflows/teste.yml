@@ -1,0 +1,11 @@
+name: Teste Actions
+
+on:
+  workflow_dispatch:
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verificar funcionamento
+        run: echo "GitHub Actions funcionando!"
